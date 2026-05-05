@@ -1,0 +1,10 @@
+The files identified as LicenseRef-SnapEDA-Component-Data contain imported or
+generated component data for Keystone Electronics part 7770 with SnapEDA
+source-origin references.
+
+These files are preserved for board reproducibility. They are not relicensed by
+André Fiedler / SunboX under CERN-OHL-S-2.0, CC-BY-SA-4.0, or any separate
+commercial license offered for this project.
+
+Use of this component data is subject to the terms of its original source,
+provider, and rights holders.

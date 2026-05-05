@@ -1,0 +1,60 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Rotary-Dial-Tester-Adapter
+Upstream-Contact: André Fiedler <mail@andrefiedler.de>
+Source: https://github.com/SunboX/Rotary-Dial-Tester-Adapter
+
+Files:
+ .gitignore
+ .reuse/dep5
+ COMMERCIAL-LICENSE.md
+ CONTRIBUTING.md
+ LICENSE
+ NOTICE.md
+ README.md
+ graphics/logo.svg
+ pictures/*.jpg
+ pictures/*.png
+Copyright: 2026 André Fiedler
+License: CC-BY-SA-4.0
+
+Files:
+ Rotary-Dial-Tester-Adapter.kicad_pcb
+ Rotary-Dial-Tester-Adapter.kicad_prl
+ Rotary-Dial-Tester-Adapter.kicad_pro
+ Rotary-Dial-Tester-Adapter.kicad_sch
+ adapter-wooden-base/*
+ fabrication-toolkit-options.json
+ fp-info-cache
+ fp-lib-table
+ graphics/Edge_Cuts_for_base.svg
+ graphics/W48_W49_Nummernschalter_Adapter-Edge_Cuts.svg
+ graphics/W48_W49_Nummernschalter_Adapter-F_Courtyard.svg
+ graphics/W48_W49_Nummernschalter_Adapter-F_Fab.svg
+ graphics/W48_W49_Nummernschalter_Adapter-F_Mask.svg
+ graphics/W48_W49_Nummernschalter_Adapter-F_Silkscreen.svg
+ graphics/W48_W49_Nummernschalter_Adapter-Margin.svg
+ graphics/W48_W49_Nummernschalter_Adapter_Base.E12
+ graphics/W48_W49_Nummernschalter_Adapter_Base.svg
+ graphics/base-cut.svg
+ graphics/edge-cuts.svg
+ graphics/edge-silkscreen.svg
+ production/Rotary_Dial_Tester_Adapter_1.3.zip
+ production/backups/Rotary_Dial_Tester_Adapter_1.3_2026-01-12_20-14-01.zip
+ production/bom.csv
+ production/designators.csv
+ production/netlist.ipc
+ production/positions.csv
+ sym-lib-table
+Copyright: 2026 André Fiedler
+License: CERN-OHL-S-2.0
+
+Files:
+ parts/7770.pretty/7770.kicad_sym
+ parts/7770.pretty/7770.step
+ parts/7770.pretty/KEYSTONE_7770.kicad_mod
+ parts/7770.pretty/how-to-import.htm
+Copyright: Keystone Electronics / SnapEDA contributors
+License: LicenseRef-SnapEDA-Component-Data
+Comment: The repository preserves this third-party component data and its
+ source-origin references for board reproducibility. It is not relicensed under
+ the SunboX public project licenses.

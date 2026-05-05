@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 André Fiedler
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 # Rotary Dial Tester Adapter
 
 A small connector/adapter for testing vintage rotary dials (e.g., W48/W49) on a computer. It connects via DB9 RS232 (use an RS232-to-USB adapter) and provides both color-coded screw terminals (GE/GR/BR/WE) and a 4-pin connector for the dial wiring. This repository contains the KiCad project files.
@@ -53,6 +58,31 @@ Project: https://github.com/SunboX/Rotary-Dial-Tester (live: https://rotary-dial
 ![Adapter RS232 angle view](pictures/adapter-rs232-angle.jpg)
 
 ## License
-This repository is licensed under PolyForm Noncommercial 1.0.0.
-See `LICENSE` for the full license text and `NOTICE` for the
-required notices that must accompany redistribution.
+This project is available under two licensing options:
+
+### 1. Open hardware and documentation licenses
+
+Hardware design files in this repository are licensed under the CERN Open
+Hardware Licence Version 2 - Strongly Reciprocal (`CERN-OHL-S-2.0`).
+
+Documentation, photos, diagrams, and other media are licensed under Creative
+Commons Attribution-ShareAlike 4.0 (`CC-BY-SA-4.0`) unless otherwise marked.
+
+### 2. Commercial/proprietary license
+
+For use in closed-source, proprietary, or otherwise public-license-incompatible
+products, a separate commercial license is required.
+
+Commercial licensing contact: [mail@andrefiedler.de](mailto:mail@andrefiedler.de)
+
+### Attribution / notices
+
+Copyright (C) 2026 André Fiedler.
+
+Copyright, license, attribution, and source-origin notices must be preserved as
+required by the applicable public licenses and the notice files in this
+repository.
+
+The component data in `parts/7770.pretty/` contains third-party source-origin
+metadata for Keystone Electronics / SnapEDA material and is not relicensed by
+this project. See `NOTICE.md` and `.reuse/dep5` for details.
